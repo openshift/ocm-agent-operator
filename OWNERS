@@ -4,6 +4,7 @@ reviewers:
 - typeid
 - hectorakemp
 - srep-functional-team-hulk
+- rosa-services-fibonacci
 
 approvers:
 - tkong-redhat
@@ -13,3 +14,4 @@ approvers:
 - charlesgong
 - Tafhim
 - rosa-staff-engineers
+- rosa-services-fibonacci
